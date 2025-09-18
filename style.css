@@ -1,0 +1,102 @@
+:root {/*declaro variables de color para su uso*/
+    --main-color: lightyellow;
+    --secundary-color: lavender;
+    --terceary-color: lightblue;
+    --item-vaso: green;
+    --item-olla: gray;
+    --item-plato: bisque;
+    --item-cama: white;
+    --item-armario: brown;
+    --item-lampara: yellow;
+    --item-sofa: gray;
+    --item-televisor: black;
+    --item-mesa: sienna;    
+}
+*{/*reset pagina*/
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.kitchen{/*establesco un fondo y un espacio interno*/
+    background-color: var(--main-color);
+    padding: 10px;
+}
+.kitchen-item--new{
+    /*le doy solor a las letras y la letra en negrita*/
+    color: var(--secundary-color);
+    font-weight: bold;
+}
+.bedroom{/* le doy un fondo y espaciado interno*/
+    background-color: var(--secundary-color);
+    padding: 10px;
+}
+.beddroom-item--big{
+    /*cambio el tamaño de la letra*/
+font-size: 20px;
+}
+.living-room{
+    /* le doy un fondo y espaciado interno*/
+    background-color:var(--terceary-color) ;
+    padding: 10px;
+}
+.kitchen--item__Olla--gris{
+/* le doy un color a olla, un borde solido y un ancho segun el contenido*/
+    color: var(--item-olla);
+    border: 2px solid var(--item-olla);
+    width: fit-content;
+}
+.kitchen--item__plato-old{/* le doy un color a plato, un borde punteado y un tamaño de letra*/
+    
+    color: var(--item-plato);  
+    font-size: 16px;
+    border: 2px dashed var(--item-plato);
+    width: fit-content;
+}
+.kitchen--item__vaso--new{/*le cambio la fuente, el tamaño la letra, un color declarado en variable, un borde solido y un ancho que dependa del contenido*/
+    font-weight: bold;
+    font-size: 18px;
+    color: var(--item-vaso);    
+    border: 2px solid var(--item-vaso);
+    width: fit-content;
+}
+.bedroom--item__cama--big{
+    /*le cambio la fuente, el tamaño a la letra, un color declarado en variable, un borde solido y un ancho que dependa del contenido*/
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--item-cama);
+    border: 2px solid var(--item-cama);
+    width: fit-content;
+}
+.bedroom--item__armario--brown{
+    /*le cambio el tamaño a la letra, un color declarado en variable, un borde punteado y un ancho que dependa del contenido*/
+    color: var(--item-armario);
+    font-size: 16px;
+    border: 2px dashed var(--item-armario);
+    width: fit-content;
+}
+.bedroom--item__lampara--amarrilla{/*le cambio el tamaño a la letra, un color declarado en variable, un borde solido y un ancho que dependa del contenido*/
+    color: var(--item-lampara);
+    font-size: 14px;
+    border: 2px solid var(--item-lampara);
+    width: fit-content;
+}
+.living-room--item__sofa--gris{/*le cambio la fuente, el tamaño a la letra, un color declarado en variable, un borde punteado y un ancho que dependa del contenido*/
+    color: var(--item-sofa);
+    font-weight: bold;
+    font-size: 18px;
+    border: 2px dotted var(--item-sofa);
+    width: fit-content;
+}
+.living-room--item__televisor--borde{/*le doy in borde solido, un color declarado en variable y un ancho que dependa del contenido */
+    border: 2px solid black;
+    color: var(--item-televisor);
+    width: fit-content;
+}
+.living-room--item--new__mesa--pequeña{/*le cambio el tamaño a la letra, un color declarado en variable, un borde punteado y un ancho que dependa del contenido*/
+    font-size: 14px;
+    color: var(--item-mesa);
+    border: 2px dashed var(--item-mesa);
+    width: fit-content;
+}
+
+
